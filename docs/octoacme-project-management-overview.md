@@ -17,8 +17,14 @@ Applies to all cross-functional projects that deliver product features, services
 - Project Manager (PM): coordinates delivery, schedules, risk, communications.
 - Product Manager (PdM): defines outcomes, prioritizes backlog, and measures success.
 - Developers: implement features, collaborate on design and testability.
-- QA/Testing: validate quality and acceptance criteria.
+- QA/Testing Engineer: validates quality and acceptance criteria.
 - Stakeholders: provide inputs and approvals.
+- UX Designer: shapes user experience through research, design, and prototyping.
+- DevOps Engineer: manages CI/CD pipelines, infrastructure, and deployment processes.
+- Business Analyst: gathers requirements and translates business needs into features.
+- Customer Support Liaison: channels user feedback into project priorities and communicates releases to users.
+
+> See [Roles & Personas](octoacme-roles-and-personas.md) for full descriptions and [RACI Matrix](octoacme-raci-matrix.md) for accountability by project phase.
 
 ## Key Artifacts
 - Project Charter / One-pager
